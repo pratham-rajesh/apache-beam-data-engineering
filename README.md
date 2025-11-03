@@ -23,7 +23,7 @@ This exercise demonstrates key Apache Beam features in Python using Google Colab
 
 ## 🎥 Video Walkthrough
 _Add your video demo link here:_  
-👉 [Video Demo Link (to be added)]()
+👉 [https://youtu.be/W_wTx7-ER8g]()
 
 ---
 
